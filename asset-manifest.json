@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/DoctorGreeb/first-app/static/css/main.574cd199.css",
+    "main.js": "/DoctorGreeb/first-app/static/js/main.9a5be8c6.js",
+    "static/js/453.5e4a00b4.chunk.js": "/DoctorGreeb/first-app/static/js/453.5e4a00b4.chunk.js",
+    "index.html": "/DoctorGreeb/first-app/index.html",
+    "main.574cd199.css.map": "/DoctorGreeb/first-app/static/css/main.574cd199.css.map",
+    "main.9a5be8c6.js.map": "/DoctorGreeb/first-app/static/js/main.9a5be8c6.js.map",
+    "453.5e4a00b4.chunk.js.map": "/DoctorGreeb/first-app/static/js/453.5e4a00b4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.574cd199.css",
+    "static/js/main.9a5be8c6.js"
+  ]
+}
